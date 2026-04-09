@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div>
+            <h3>ADD Stock</h3>
+            <input type="text" placeholder="Item name..." id="itemName">
+            <input type="number" placeholder="Cost Price..." id="costPrice">
+            <input type="number" placeholder="Selling Price..." id="sellingPrice">
+            <input type="number" placeholder="Quanitity..." id="stockQty">
+            <button onclick="addStock()">Add Stock</button>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Item</th>
+                        <th>Stock</th>
+                        <th>Cost</th>
+                        <th>Selling</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody id="stockTable"></tbody>
+            </table>            
+        </div>
+
+        <hr>
+
+        <div>
+            <h3>Add Sale</h3>
+            <select id="saleItem"></select>
+            <input type="number" id="saleQty" placeholder="Qty...">
+            <button onclick="addSale()">Add Sale</button>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Item</th>
+                        <th>Qty</th>
+                        <th>Revenue</th>
+                        <th>Profit</th>
+                    </tr>
+                </thead>
+                <tbody id="salesTable"></tbody>
+            </table>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
